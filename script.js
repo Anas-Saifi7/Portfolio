@@ -46,7 +46,7 @@
 
 // Typing Effect
 const typingText = document.querySelector('.typing-text');
-const words = ["Web Developer", "AI Engineer"];
+const words = ["Web Developer", ];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
